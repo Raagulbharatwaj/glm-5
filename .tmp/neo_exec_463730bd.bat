@@ -1,0 +1,1 @@
+mkdir src configs examples data && echo. > requirements.txt

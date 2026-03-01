@@ -1,0 +1,1 @@
+call venv\Scripts\activate.bat && pip install bitsandbytes && python examples\generate_code.py --test
